@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>IVORY Bot — Privacy Policy</title><style>
+:root { color-scheme: light; --navy:#18324b; --ink:#1f2937; --muted:#586779; --line:#dbe3ea; --paper:#ffffff; --bg:#f3f6f9; }
+* { box-sizing: border-box; }
+body { margin:0; background:var(--bg); color:var(--ink); font:16px/1.65 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif; }
+main { max-width:860px; margin:38px auto; padding:36px 42px; background:var(--paper); border:1px solid var(--line); border-radius:16px; box-shadow:0 8px 28px rgba(24,50,75,.06); }
+h1,h2,h3 { color:var(--navy); line-height:1.25; }
+h1 { font-size:2rem; margin:.1em 0 .25em; }
+h2 { margin:1.6em 0 .45em; font-size:1.25rem; }
+p,li { max-width:78ch; }
+.meta { color:var(--muted); margin:0 0 1.8em; }
+a { color:#155d91; }
+footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em; padding-top:1em; font-size:.92rem; }
+@media(max-width:640px) { main { margin:0; border-radius:0; padding:24px 19px; border:0; } h1 { font-size:1.7rem; } }
+</style></head>
+<body><main>
+<h1>IVORY Bot — Privacy Policy</h1>
+<p class="meta">Effective date: December 4, 2026 · Last updated: December 4, 2026</p>
+<p>This Privacy Policy explains how the IVORY Discord bot (“Bot”), operated for the IVORY / War Elephants World of Tanks clan (“IVORY,” “we,” “us,” or “our”), processes information when you interact with it.</p>
+<h2>1. Information we process</h2>
+<ul>
+<li><strong>Discord account and membership information:</strong> Discord user ID and username/display name associated with a registration; current membership in the IVORY Discord server; and whether you hold the IVORY Member role. The Bot checks membership and role status when you use its commands and availability controls.</li>
+<li><strong>World of Tanks account and clan information:</strong> in-game name (IGN), Wargaming account ID, current clan membership, clan role, and available clan join-date information retrieved from Wargaming’s API. The current clan roster is used to verify submitted registrations and later updates.</li>
+<li><strong>Information you submit:</strong> your Tier X and Tier XI tank counts, selected time zone, activity types, weekdays, and local start/end times for your availability schedule.</li>
+<li><strong>Clan statistics:</strong> public player statistics such as WN8, WNX, and battle counts may be retrieved for roster reporting from Tomato.gg and, where necessary, Unicum.gg.</li>
+<li><strong>Interaction and technical information:</strong> the Bot processes slash-command options and availability menu/button selections. A temporary availability wizard session is held in the Bot process memory and expires after approximately 30 minutes.</li>
+</ul>
+<h2>2. Information the Bot does not request</h2>
+<p>The Bot does not ask for your Discord password, Discord authentication token, Wargaming password, or other account login credentials. The Bot is configured with the Discord Guilds and Guild Members intents; it does not request the Message Content intent and is not designed to read or store ordinary chat-channel message histories.</p>
+<h2>3. How we use information</h2>
+<p>We use the information above only to operate the clan-management features: verify that a user is currently eligible to submit data, link a Discord profile to a current Wargaming clan account, maintain the active roster, show member tank counts, coordinate weekly availability, and display clan-related player statistics.</p>
+<h2>4. Where information is stored and who processes it</h2>
+<ul>
+<li><strong>Discord:</strong> commands, interactions, role checks, and direct messages are processed through Discord. Discord handles its own platform data under its own policies.</li>
+<li><strong>Google Sheets and Google Apps Script:</strong> submitted member profiles, tank counts, time zones, and availability schedules are stored in the IVORY clan spreadsheet and processed by its Apps Script web app. The spreadsheet is intended for access by authorized IVORY administrators; the spreadsheet owner must configure Google Drive sharing to restrict access appropriately.</li>
+<li><strong>Wargaming:</strong> the Apps Script requests the current public clan roster to match in-game names to account IDs and verify continuing clan membership. Discord user IDs are not needed by Wargaming for this roster lookup.</li>
+<li><strong>Tomato.gg and Unicum.gg:</strong> public player identifiers are used to request public game-statistics data for roster reporting. These services operate independently and apply their own policies.</li>
+</ul>
+<p>We do not sell Discord API data or use it for advertising. We do not use Bot data for unrelated profiling or machine-learning training.</p>
+<h2>5. Retention and deletion</h2>
+<p>Member profile and availability information is kept in the IVORY spreadsheet while it is needed for active clan administration. The current roster-sync automation removes a departed player’s active Member Profile, availability entries, and Username History entries after a complete, validated Wargaming roster sync identifies that the player has left the IVORY Wargaming clan. The Membership Log is intentionally retained as a historical administrative record of membership events such as joining, leaving, or role changes; it is not automatically cleared when a player leaves.</p>
+<p>Removing the IVORY Member role or leaving the Discord server blocks further use of the Bot, but does not by itself immediately erase existing spreadsheet records. The <code>/clearavailability</code> command removes your saved availability schedule only; it does not delete your member profile or the Membership Log. You may request access, correction, or deletion of information by contacting IVORY using the contact details below. Some historical administrative records may be retained where needed to document clan membership history.</p>
+<h2>6. Security and access</h2>
+<p>The Bot uses a shared-secret bridge between the Bot and Google Apps Script and keeps its Discord bot token in the Bot host’s environment configuration. Access to the spreadsheet and bot-hosting environment should be limited to trusted IVORY administrators. No internet service can be guaranteed to be completely secure, and we cannot promise absolute security.</p>
+<h2>7. Children and age requirements</h2>
+<p>The Bot is intended for people who are permitted to use Discord and the relevant game services under the minimum age requirements and applicable laws in their location. It is not designed to collect sensitive personal information.</p>
+<h2>8. Changes to this Privacy Policy</h2>
+<p>We may update this Privacy Policy when Bot features, data handling, or legal requirements change. We will post the updated version at this same URL and revise the “Last updated” date.</p>
+<h2>9. Contact and privacy requests</h2>
+<p>To ask a question or request access, correction, or deletion of information processed by the Bot, contact IVORY at: <strong><a href="mailto:ivorybotsupport@gmail.com">ivorybotsupport@gmail.com</a></strong>.</p>
+<h2>10. Third-party services</h2>
+<p>Discord, Google, Wargaming, Tomato.gg, and Unicum.gg are independent services. Their respective privacy policies govern information they process directly through their services.</p>
+<footer><a href="terms.html">Terms of Service</a></footer>
+</main></body></html>
