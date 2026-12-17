@@ -30,12 +30,13 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 <p>This policy covers what the bot does in the IVORY Community server.</p>
 
 <h2>What the bot stores</h2>
-<p>The bot keeps three kinds of records about people, in one database file.</p>
+<p>The bot keeps four kinds of records about people, in one database file.</p>
 <div class="table"><table>
 <tr><th>Record</th><th>What’s in it</th><th>Where it comes from</th><th>Who it’s about</th></tr>
 <tr><td data-label="Record">Roster entry</td><td data-label="What’s in it">Wargaming account ID, in-game name, clan, clan rank, date joined the clan</td><td data-label="Where it comes from">Wargaming’s public clan rosters</td><td data-label="Who it’s about">Every member of the server’s active clans, registered or not</td></tr>
 <tr><td data-label="Record">Discord link</td><td data-label="What’s in it">Your Discord user ID, the Wargaming account it’s linked to, whether you or an officer linked it (and which officer), and when</td><td data-label="Where it comes from"><code>/register</code>, or an officer’s <code>/link</code></td><td data-label="Who it’s about">Members who are linked</td></tr>
 <tr><td data-label="Record">Waiting registration</td><td data-label="What’s in it">The in-game name you typed, your Discord user ID, and when you asked</td><td data-label="Where it comes from"><code>/register</code>, when Wargaming hasn’t listed your name in the clan yet (it can take up to 24 hours)</td><td data-label="Who it’s about">Members waiting to be linked</td></tr>
+<tr><td data-label="Record">Maneuvers departure</td><td data-label="What’s in it">When you left, the clan you left, your in-game name and rank, and your Discord user ID</td><td data-label="Where it comes from">Leaving a clan while officers have Maneuvers mode on</td><td data-label="Who it’s about">Linked members who leave during Maneuvers or clan wars</td></tr>
 </table></div>
 <p>It also notes when it last checked each clan, which holds nothing about people.</p>
 
@@ -55,6 +56,7 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 <li>It links members who registered before Wargaming listed them, as soon as their name shows up.</li>
 <li>When a linked member leaves a clan, it can take that clan’s roles off them in Discord and give them the guest role. Discord’s audit log records each change.</li>
 <li>When an officer presses its Update nickname button, it sets a linked member’s Discord nickname to their in-game name.</li>
+<li>While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 20 days asks officers whether to remove them.</li>
 <li>It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.</li>
 </ul>
 <p>Officers see this data through officer-only commands and the alerts channel. The server owner can also see the database file on their computer. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.</p>
@@ -71,9 +73,11 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 
 <h2>How long data is kept, and how to have it removed</h2>
 <p>Everything the bot holds about you is deleted when you leave the server’s clans, usually within 10 minutes. The bot confirms a departure on two checks in a row before deleting anything.</p>
+<p>The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 20 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.</p>
 <ul>
-<li><strong>Discord link:</strong> deleted when you leave all of the server’s clans, when you leave the Discord server, or when an officer removes it with <code>/unlink</code>.</li>
+<li><strong>Discord link:</strong> deleted when you leave all of the server’s clans (during Maneuvers mode, see above), when you leave the Discord server, or when an officer removes it with <code>/unlink</code>.</li>
 <li><strong>Roster entry:</strong> deleted when you leave all of the server’s clans, or when your clan is removed from the bot’s settings.</li>
+<li><strong>Maneuvers departure:</strong> deleted when you come back to one of the server’s clans, when an officer chooses to remove or keep your roles, when you leave the Discord server, or when an officer removes your link with <code>/unlink</code>.</li>
 <li><strong>Waiting registration:</strong> deleted once you’re linked, after 48 hours if your name hasn’t shown up by then, when you run <code>/register</code> again, when you leave the Discord server, or when an officer removes it with <code>/unlink</code>.</li>
 </ul>
 <p>To have your data removed or corrected, ask any officer. They can remove your link or a waiting registration straight away with <code>/unlink</code>, or fix a link with <code>/link</code>. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming every few minutes. The reply to <code>/register</code> tells members this.</p>
