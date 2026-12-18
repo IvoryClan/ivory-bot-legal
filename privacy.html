@@ -67,14 +67,15 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 <p>Officers see this data through officer-only commands and the alerts channel. The developer, who runs the bot, can also see the database file on their computer. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.</p>
 
 <h2>Other services the bot uses</h2>
-<p>The bot talks to three outside services, and sends each only what a feature needs.</p>
+<p>The bot talks to four outside services, and sends each only what a feature needs.</p>
 <div class="table"><table>
 <tr><th>Service</th><th>What the bot sends</th><th>When</th></tr>
 <tr><td data-label="Service">Discord</td><td data-label="What the bot sends">Its messages, commands and replies</td><td data-label="When">Whenever the bot is running; <a href="https://discord.com/privacy">Discord’s privacy policy</a> covers your use of Discord itself</td></tr>
 <tr><td data-label="Service">Wargaming</td><td data-label="What the bot sends">Clan IDs, account IDs and in-game names</td><td data-label="When">Every few minutes to read the clans’ rosters, and when an officer looks up a player or the clan’s tanks</td></tr>
 <tr><td data-label="Service">Unicum (unicum.gg)</td><td data-label="What the bot sends">A player’s in-game name and server region</td><td data-label="When">When an officer runs <code>/userstatistics</code></td></tr>
+<tr><td data-label="Service">GitHub</td><td data-label="What the bot sends">Nothing about you: only the bot’s own version number</td><td data-label="When">Once a day, to check whether a newer version of Clan Assistant is out</td></tr>
 </table></div>
-<p>Unicum and Wargaming run their own services under their own terms.</p>
+<p>Unicum, Wargaming and GitHub run their own services under their own terms.</p>
 
 <h2>How long data is kept, and how to have it removed</h2>
 <p>Everything the bot holds about you is deleted when you leave the server’s clans, usually within 10 minutes. The bot confirms a departure on two checks in a row before deleting anything. A temporary voice channel is the one record that goes with its channel instead, as listed below.</p>
