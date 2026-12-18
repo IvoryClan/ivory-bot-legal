@@ -1,2 +1,2 @@
 # clan-assistant-legal
-Privacy policy for Clan Assistant, the IVORY Community Discord bot.
+Privacy policy for Clan Assistant, an independent Discord bot for World of Tanks clans.
