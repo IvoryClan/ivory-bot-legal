@@ -35,7 +35,7 @@ If someone breaks these terms, officers can remove their link, delete their temp
 
 **Information from other services.** Clan rosters and player details come from the Wargaming.net Public API, and player stats come from [Unicum.gg / Tomato.gg]. The bot shows them as it gets them, so they can be late or wrong. For example, Wargaming can take up to 24 hours to list a new clan member.
 
-World of Tanks data © Wargaming.net. All rights reserved. The official game site is [worldoftanks.com](https://worldoftanks.com), and Wargaming’s player support is at [support.wargaming.net](https://support.wargaming.net).
+World of Tanks data © Wargaming.net. All rights reserved. The official game site is [worldoftanks.com](https://worldoftanks.com), and Wargaming’s player support is at [Wargaming Player Support](https://wargaming.net/support/en/products/wot/).
 
 **No warranty.** The bot is free and provided as it is. It can be offline, slow or wrong, and it can change or stop at any time. As far as the law allows, [who runs it], [Server name]’s officers and Clan Assistant’s developer aren’t responsible for any loss from using it, such as a missed alert, a wrong link or role change, or incorrect stats.
 
