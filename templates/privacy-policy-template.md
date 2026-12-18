@@ -53,7 +53,7 @@ The bot uses its records only to help run the clans:
 - It links members who registered before Wargaming listed them, as soon as their name shows up.
 - *(optional)* When a linked member leaves a clan, it takes that clan’s roles off them in Discord and gives them the guest role. Discord’s audit log records each change.
 - *(optional)* When an officer presses its Update nickname button, it sets a linked member’s Discord nickname to their in-game name.
-- *(optional)* While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 20 days asks officers whether to remove them.
+- *(optional)* While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 30 days asks officers whether to remove them.
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
 - *(optional)* When a clan member joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
 
@@ -76,7 +76,7 @@ Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their
 
 Everything the bot holds about you is deleted when you leave the server’s clans, usually within 10 minutes. The bot confirms a departure on two checks in a row before deleting anything.
 
-*(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 20 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
+*(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
 
 - **Discord link:** deleted when you leave all of the server’s clans, when you leave the Discord server (even while the bot is off), or when an officer removes it with `/unlink`. Your tank counts are part of your link and are deleted with it, and also if an officer links you to a different player. Running `/tanks` again replaces them.
 - **Roster entry:** deleted when you leave all of the server’s clans, or when your clan is removed from the bot’s settings.
