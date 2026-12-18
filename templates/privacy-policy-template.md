@@ -37,7 +37,7 @@ It also notes when it last checked each clan, which holds nothing about people.
 ### What the bot never stores or sends
 
 - **Player stats.** When someone in the server runs `/userstatistics`, the bot fetches the stats from [Unicum.gg / Tomato.gg], shows them once, and keeps nothing.
-- **Tank lists.** When an officer checks tank counts, the bot gets from Wargaming the tanks each player has played, counts the Tier X and XI ones, shows the numbers once, and keeps nothing.
+- **Tank lists.** When someone looks up a player with `/userstatistics`, or an officer checks the clan’s tanks, the bot gets from Wargaming the tanks each player has played, counts the Tier X and XI ones, shows the numbers once, and keeps nothing.
 - **Messages.** The bot doesn’t read or save what people write in the server.
 - **Direct messages.** The bot never sends DMs. Welcome messages are posted in the server.
 - **Who is in voice** *(optional)*. The bot sees who joins and leaves voice channels, so it knows when to make a temporary channel and when one is empty, but it doesn’t record who was in which channel or for how long. It never joins a voice channel itself.
@@ -49,7 +49,7 @@ The bot uses its records only to help run the clans:
 
 - It tells officers when someone joins or leaves a clan, changes rank or in-game name, or moves between the server’s clans. These alerts go to an officers-only channel and never ping anyone.
 - It shows officers which Discord account belongs to which player.
-- It shows officers how many Tier X and XI tanks members have, from the counts members enter with `/tanks` and from what Wargaming shows they’ve played.
+- It shows how many Tier X and XI tanks a player has, from the count they enter with `/tanks` and from what Wargaming shows they’ve played: to everyone in the server on that player’s `/userstatistics` card, and to officers for the whole clan.
 - It links members who registered before Wargaming listed them, as soon as their name shows up.
 - *(optional)* When a linked member leaves a clan, it takes that clan’s roles off them in Discord and gives them the guest role. Discord’s audit log records each change.
 - *(optional)* When an officer presses its Update nickname button, it sets a linked member’s Discord nickname to their in-game name.
@@ -57,7 +57,7 @@ The bot uses its records only to help run the clans:
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
 - *(optional)* When a clan member joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
 
-Officers see this data through officer-only commands, in `/userstatistics` replies, and in the alerts channel. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
+Officers see this data through officer-only commands, in `/userstatistics` replies, and in the alerts channel. Everyone in the server sees a player’s tank counts on their `/userstatistics` card, but not which Discord account they’re linked to. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
 
 ### Other services the bot uses
 
