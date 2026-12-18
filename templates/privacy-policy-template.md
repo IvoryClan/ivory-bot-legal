@@ -68,8 +68,9 @@ The bot sends each one only what a feature needs:
 | Discord | Its messages, commands and replies | Whenever the bot is running. Discord’s privacy policy covers your use of Discord itself |
 | Wargaming | Clan IDs, account IDs and in-game names | Every few minutes to read the clans’ rosters, and when an officer looks up a player or the clan’s tanks |
 | [Unicum.gg / Tomato.gg] | [Unicum.gg: a player’s in-game name and server region / Tomato.gg: a player’s account ID and server region] | When an officer runs `/userstatistics` |
+| GitHub | Nothing about members: only the bot’s own version number | Once a day, to check whether a newer version of Clan Assistant is out |
 
-Wargaming and [Unicum.gg / Tomato.gg] run their own services under their own terms.
+Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their own terms.
 
 ### How long data is kept, and how to have it removed
 
