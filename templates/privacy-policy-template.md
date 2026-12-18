@@ -36,7 +36,7 @@ It also notes when it last checked each clan, which holds nothing about people.
 
 ### What the bot never stores or sends
 
-- **Player stats.** When an officer runs `/userstatistics`, the bot fetches the stats from [Unicum.gg / Tomato.gg], shows them once, and keeps nothing.
+- **Player stats.** When someone in the server runs `/userstatistics`, the bot fetches the stats from [Unicum.gg / Tomato.gg], shows them once, and keeps nothing.
 - **Tank lists.** When an officer checks tank counts, the bot gets from Wargaming the tanks each player has played, counts the Tier X and XI ones, shows the numbers once, and keeps nothing.
 - **Messages.** The bot doesn’t read or save what people write in the server.
 - **Direct messages.** The bot never sends DMs. Welcome messages are posted in the server.
@@ -57,7 +57,7 @@ The bot uses its records only to help run the clans:
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
 - *(optional)* When a clan member joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
 
-Officers see this data through officer-only commands and the alerts channel. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
+Officers see this data through officer-only commands, in `/userstatistics` replies, and in the alerts channel. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
 
 ### Other services the bot uses
 
@@ -66,8 +66,8 @@ The bot sends each one only what a feature needs:
 | Service | What the bot sends | When |
 | --- | --- | --- |
 | Discord | Its messages, commands and replies | Whenever the bot is running. Discord’s privacy policy covers your use of Discord itself |
-| Wargaming | Clan IDs, account IDs and in-game names | Every few minutes to read the clans’ rosters, and when an officer looks up a player or the clan’s tanks |
-| [Unicum.gg / Tomato.gg] | [Unicum.gg: a player’s in-game name and server region / Tomato.gg: a player’s account ID and server region] | When an officer runs `/userstatistics` |
+| Wargaming | Clan IDs, account IDs and in-game names | Every few minutes to read the clans’ rosters, when someone looks up a player, and when an officer looks up the clan’s tanks |
+| [Unicum.gg / Tomato.gg] | [Unicum.gg: a player’s in-game name and server region / Tomato.gg: a player’s account ID and server region] | When someone runs `/userstatistics` |
 | GitHub | Nothing about members: only the bot’s own version number | Once a day, to check whether a newer version of Clan Assistant is out |
 
 Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their own terms.
