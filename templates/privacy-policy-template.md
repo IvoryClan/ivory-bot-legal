@@ -55,7 +55,7 @@ The bot uses its records only to help run the clans:
 - *(optional)* When an officer presses its Update nickname button, it sets a linked member’s Discord nickname to their in-game name.
 - *(optional)* While officers have Maneuvers mode on, it lets members who leave for an event keep their roles, and after 30 days asks officers whether to remove them.
 - *(optional)* It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.
-- *(optional)* When a clan member joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
+- *(optional)* When anyone in the server joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with `/voice`, and deletes it once it has been empty for a minute.
 
 Officers see this data through officer-only commands and in the alerts channel. Everyone in the server who looks up a player sees their tank counts, but not which Discord account they’re linked to. [Who runs it] can also see the database file on [their computer / the rented server]. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.
 
