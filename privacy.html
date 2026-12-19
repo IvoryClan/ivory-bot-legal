@@ -64,21 +64,21 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 <li>It welcomes new clan members with a post in the clan’s welcome channel, mentioning only the new member.</li>
 <li>When a clan member joins the “Join to create” voice channel, it makes them their own voice channel, lets them rename, limit or lock it with <code>/voice</code>, and deletes it once it has been empty for a minute.</li>
 </ul>
-<p>Officers see this data through officer-only commands, in <code>/userstatistics</code> replies, and in the alerts channel. Everyone in the server who looks up a player sees their tank counts, but not which Discord account they’re linked to. The developer, who runs the bot, can also see the database file on their computer. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.</p>
+<p>Officers see this data through officer-only commands and in the alerts channel. Everyone in the server who looks up a player sees their tank counts, but not which Discord account they’re linked to. The developer, who runs the bot, can also see the database file on their computer. Nobody sells, rents or shares it, and it isn’t used for advertising or to build profiles of people.</p>
 
 <h2>Other services the bot uses</h2>
 <p>The bot talks to four outside services, and sends each only what a feature needs.</p>
 <div class="table"><table>
 <tr><th>Service</th><th>What the bot sends</th><th>When</th></tr>
 <tr><td data-label="Service">Discord</td><td data-label="What the bot sends">Its messages, commands and replies</td><td data-label="When">Whenever the bot is running; <a href="https://discord.com/privacy">Discord’s privacy policy</a> covers your use of Discord itself</td></tr>
-<tr><td data-label="Service">Wargaming</td><td data-label="What the bot sends">Clan IDs, account IDs and in-game names</td><td data-label="When">Every few minutes to read the clans’ rosters, when someone looks up a player, and when an officer looks up the clan’s tanks</td></tr>
+<tr><td data-label="Service">Wargaming</td><td data-label="What the bot sends">Clan IDs, account IDs and in-game names</td><td data-label="When">Once an hour to read the clans’ rosters, when someone looks up a player, and when an officer looks up the clan’s tanks</td></tr>
 <tr><td data-label="Service">Unicum (unicum.gg)</td><td data-label="What the bot sends">A player’s in-game name and server region</td><td data-label="When">When someone runs <code>/userstatistics</code></td></tr>
 <tr><td data-label="Service">GitHub</td><td data-label="What the bot sends">Nothing about you: only the bot’s own version number</td><td data-label="When">Once a day, to check whether a newer version of Clan Assistant is out</td></tr>
 </table></div>
 <p>Unicum, Wargaming and GitHub run their own services under their own terms.</p>
 
 <h2>How long data is kept, and how to have it removed</h2>
-<p>Everything the bot holds about you is deleted when you leave the server’s clans, usually within 10 minutes. The bot confirms a departure on two checks in a row before deleting anything. A temporary voice channel is the one record that goes with its channel instead, as listed below.</p>
+<p>Everything the bot holds about you is deleted when you leave the server’s clans, usually within 2 hours. The bot confirms a departure on two checks in a row before deleting anything. A temporary voice channel is the one record that goes with its channel instead, as listed below.</p>
 <p>The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.</p>
 <ul>
 <li><strong>Discord link:</strong> deleted when you leave all of the server’s clans (during Maneuvers mode, see above), when you leave the Discord server, or when an officer removes it with <code>/unlink</code>. Your tank counts are part of your link and are deleted with it, and also if an officer links you to a different player. Running <code>/tanks</code> again replaces them.</li>
@@ -87,7 +87,7 @@ footer { border-top:1px solid var(--line); color:var(--muted); margin-top:2.4em;
 <li><strong>Temporary voice channel:</strong> deleted when the channel is deleted. The bot deletes the channel a minute after the last person leaves it, or when the bot next starts if it was off. If the owner leaves the channel or the Discord server while others are still in it, one of them becomes the owner.</li>
 <li><strong>Waiting registration:</strong> deleted once you’re linked, after 48 hours if your name hasn’t shown up by then, when you run <code>/register</code> again, when you leave the Discord server, or when an officer removes it with <code>/unlink</code>.</li>
 </ul>
-<p>To have your data removed or corrected, ask any officer. They can remove your link, with your tank counts, or a waiting registration straight away with <code>/unlink</code>, or fix a link with <code>/link</code>. You can correct your own tank counts by running <code>/tanks</code> again. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming every few minutes. The reply to <code>/register</code> tells members this.</p>
+<p>To have your data removed or corrected, ask any officer. They can remove your link, with your tank counts, or a waiting registration straight away with <code>/unlink</code>, or fix a link with <code>/link</code>. You can correct your own tank counts by running <code>/tanks</code> again. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming once an hour. The reply to <code>/register</code> tells members this.</p>
 
 <h2>How the data is protected</h2>
 <p>The database file and the bot’s keys sit on the developer’s computer, whose drive is encrypted.</p>
