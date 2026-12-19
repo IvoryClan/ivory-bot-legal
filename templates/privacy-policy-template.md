@@ -66,7 +66,7 @@ The bot sends each one only what a feature needs:
 | Service | What the bot sends | When |
 | --- | --- | --- |
 | Discord | Its messages, commands and replies | Whenever the bot is running. Discord’s privacy policy covers your use of Discord itself |
-| Wargaming | Clan IDs, account IDs and in-game names | Once an hour to read the clans’ rosters, when someone looks up a player, and when an officer looks up the clan’s tanks |
+| Wargaming | Clan IDs, account IDs and in-game names | Every half hour to read the clans’ rosters, when someone looks up a player, and when an officer looks up the clan’s tanks |
 | [Unicum.gg / Tomato.gg] | [Unicum.gg: a player’s in-game name and server region / Tomato.gg: a player’s account ID and server region] | When someone runs `/userstatistics` |
 | GitHub | Nothing about members: only the bot’s own version number | Once a day, to check whether a newer version of Clan Assistant is out |
 
@@ -74,7 +74,7 @@ Wargaming, [Unicum.gg / Tomato.gg] and GitHub run their own services under their
 
 ### How long data is kept, and how to have it removed
 
-Everything the bot holds about you is deleted when you leave the server’s clans, usually within 2 hours. The bot confirms a departure on two checks in a row before deleting anything.
+Everything the bot holds about you is deleted when you leave the server’s clans, usually within an hour. The bot confirms a departure on two checks in a row before deleting anything.
 
 *(optional)* The exception is Maneuvers mode, which officers turn on during Maneuvers and clan wars, when members often play for another clan for a while. If you leave while it’s on, your link stays, with a note of when you left, until you come back or, 30 days after you left, an officer chooses to remove or keep your roles. Then the note and the link are deleted.
 
@@ -84,7 +84,7 @@ Everything the bot holds about you is deleted when you leave the server’s clan
 - **Maneuvers departure** *(optional)*: deleted when you come back to one of the server’s clans, when an officer chooses to remove or keep your roles, when you leave the Discord server, or when an officer removes your link with `/unlink`.
 - **Temporary voice channel** *(optional)*: deleted when the channel is deleted, a minute after the last person leaves it, or when the bot next starts if it was off. If the owner leaves while others are still in it, one of them becomes the owner.
 
-To have your data removed or corrected, ask any officer. They can remove your link, with your tank counts, or a waiting registration straight away with `/unlink`, or fix a link with `/link`. You can correct your own tank counts by running `/tanks` again. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming once an hour.
+To have your data removed or corrected, ask any officer. They can remove your link, with your tank counts, or a waiting registration straight away with `/unlink`, or fix a link with `/link`. You can correct your own tank counts by running `/tanks` again. Your roster entry stays while you’re in one of the clans, because it’s public clan information the bot rereads from Wargaming every half hour.
 
 ### How the data is protected
 
